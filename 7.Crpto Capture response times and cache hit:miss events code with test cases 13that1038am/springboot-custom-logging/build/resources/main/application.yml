@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: custom-logging-demo
+
+logging:
+  level:
+    root: INFO
+    com.example.logging: DEBUG
+
+redisson:
+  address: "redis://localhost:6379"
